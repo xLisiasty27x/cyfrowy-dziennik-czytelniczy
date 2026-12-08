@@ -28,29 +28,31 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .logo {
     font-weight: bold;
     font-size: 1.2rem;
     color: var(--primary);
+    text-decoration: none;
 }
 
-.navbar nav button {
-    background: none;
-    border: none;
+.nav-link {
+    text-decoration: none;
+    color: var(--text-color);
     padding: 0.5rem 1rem;
-    margin-left: 0.5rem;
-    cursor: pointer;
-    font-size: 0.95rem;
+    margin-left: 0.25rem;
     border-radius: 4px;
-    transition: background 0.2s;
+    font-size: 0.95rem;
+    display: inline-block;
+    transition: background 0.2s, color 0.2s;
 }
 
-.navbar nav button:hover, .navbar nav button.active {
+.nav-link:hover,
+.nav-link.active {
     background-color: var(--primary);
-    color: white;
+    color: #ffffff;
 }
 
 /* Kontener główny */
@@ -65,32 +67,55 @@ body {
 }
 
 /* Ekran startowy i kafle */
+.eyebrow {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
 .hero h1 {
     margin-bottom: 0.5rem;
 }
-.hero p {
+
+.hero-desc {
     color: #4b5563;
-    margin-bottom: 2rem;
+    margin-bottom: 1.25rem;
 }
+
+.hero-cta {
+    margin-bottom: 1.75rem;
+}
+
 .action-tiles {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 1.5rem;
 }
+
 .tile {
     background: var(--card-bg);
     padding: 1.5rem;
     border-radius: 8px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
     cursor: pointer;
     border: 2px solid transparent;
     transition: border-color 0.2s;
 }
+
 .tile:hover {
     border-color: var(--primary);
 }
 
-/* Wybór dwupanelowy */
+/* Katalog i szczegóły */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
 .split-view {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -98,11 +123,12 @@ body {
     margin-top: 1rem;
 }
 
-.list-panel, .details-panel {
+.list-panel,
+.details-panel {
     background: var(--card-bg);
     padding: 1.5rem;
     border-radius: 8px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
     min-height: 300px;
 }
 
@@ -114,8 +140,27 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+
 .ksiazka-item:hover {
     background-color: #f9fafb;
+}
+
+.ksiazka-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-width: 0;
+}
+
+.ksiazka-meta strong,
+.ksiazka-meta small {
+    overflow-wrap: anywhere;
+}
+
+.status-badge {
+    white-space: nowrap;
+    margin-left: 0.75rem;
+    font-size: 0.9rem;
 }
 
 .placeholder-info {
@@ -123,12 +168,46 @@ body {
     font-style: italic;
 }
 
+.szczegoly-grid {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.okladka-img {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+.brak-okladki {
+    width: 100%;
+    min-height: 220px;
+    border: 2px dashed var(--border-color);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    color: #6b7280;
+    background-color: #f9fafb;
+}
+
+.id-info {
+    font-size: 0.85rem;
+    color: #4b5563;
+    margin-bottom: 0.25rem;
+}
+
 /* Formularz */
 form {
     background: var(--card-bg);
     padding: 2rem;
     border-radius: 8px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
     max-width: 600px;
 }
 
@@ -142,7 +221,8 @@ form {
     font-weight: 500;
 }
 
-.form-group input, .form-group select {
+.form-group input,
+.form-group select {
     width: 100%;
     padding: 0.75rem;
     border: 1px solid var(--border-color);
@@ -171,8 +251,15 @@ form {
     border-radius: 4px;
     cursor: pointer;
 }
+
 .btn-primary:hover {
     background-color: var(--primary-hover);
+}
+
+.btn-lg {
+    padding: 0.9rem 1.75rem;
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 .btn-secondary {
@@ -184,13 +271,36 @@ form {
     cursor: pointer;
 }
 
-/* Wąski ekran (Pionowy Stos - Wzorzec mobilny) */
+/* Stopka */
+.footer {
+    max-width: 1000px;
+    margin: 3rem auto 1.5rem;
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+/* Wąski ekran */
 @media (max-width: 768px) {
-    .split-view {
-        grid-template-columns: 1fr; /* Zmiana z 2 kolumn na jedną kolumnę (pionowy stos) */
+    .split-view,
+    .szczegoly-grid {
+        grid-template-columns: 1fr;
     }
+
     .navbar {
         flex-direction: column;
         gap: 1rem;
+    }
+
+    .navbar nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.25rem;
     }
 }

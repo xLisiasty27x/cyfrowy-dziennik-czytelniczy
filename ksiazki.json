@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "tytul": "Wiedźmin: Ostatnie Życzenie",
+    "autor": "Andrzej Sapkowski",
+    "status": "Przeczytane",
+    "ocena": 9,
+    "data": "2026-10-01",
+    "okladka": "",
+    "notatki": "Świetne otwarcie cyklu."
+  },
+  {
+    "id": 2,
+    "tytul": "Hobbit, czyli tam i z powrotem",
+    "autor": "J.R.R. Tolkien",
+    "status": "W trakcie",
+    "ocena": 8,
+    "data": "2026-11-05",
+    "okladka": "",
+    "notatki": "Rekord testowy bez zdjęcia okładki."
+  },
+  {
+    "id": 3,
+    "tytul": "Solaris",
+    "autor": "Stanisław Lem",
+    "status": "Do przeczytania",
+    "ocena": 0,
+    "data": "2026-11-15",
+    "okladka": "",
+    "notatki": "Ocena równa 0."
+  },
+  {
+    "id": 4,
+    "tytul": "Kroniki Diuny: Opowieść o pustynnej planecie Arrakis, polityce rodów i dojrzewaniu młodego dziedzica w obliczu nieznanego losu",
+    "autor": "Frank Herbert",
+    "status": "W trakcie",
+    "ocena": 9,
+    "data": "2026-11-18",
+    "okladka": "",
+    "notatki": "Rekord z bardzo długim tytułem."
+  },
+  {
+    "id": 5,
+    "tytul": "Rok 1984",
+    "autor": "George Orwell",
+    "status": "Przeczytane",
+    "ocena": 9,
+    "data": "2026-09-20",
+    "okladka": "",
+    "notatki": "Klasyka antyutopii."
+  },
+  {
+    "id": 6,
+    "tytul": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "status": "Przeczytane",
+    "ocena": 8,
+    "data": "2026-09-28",
+    "okladka": "",
+    "notatki": "Krótka i mocna powieść."
+  },
+  {
+    "id": 7,
+    "tytul": "Lśnienie",
+    "autor": "Stephen King",
+    "status": "W trakcie",
+    "ocena": 7,
+    "data": "2026-11-22",
+    "okladka": "",
+    "notatki": "Klimat hotelu Overlook."
+  },
+  {
+    "id": 8,
+    "tytul": "Folwark zwierzęcy",
+    "autor": "George Orwell",
+    "status": "Przeczytane",
+    "ocena": 8,
+    "data": "2026-08-14",
+    "okladka": "",
+    "notatki": "Satyra polityczna."
+  },
+  {
+    "id": 9,
+    "tytul": "Neuromanta",
+    "autor": "William Gibson",
+    "status": "Do przeczytania",
+    "ocena": 0,
+    "data": "2026-12-01",
+    "okladka": "",
+    "notatki": "Do przeczytania w wolnej chwili."
+  },
+  {
+    "id": 10,
+    "tytul": "Dżuma",
+    "autor": "Albert Camus",
+    "status": "Przeczytane",
+    "ocena": 8,
+    "data": "2026-07-11",
+    "okladka": "",
+    "notatki": "Warto wrócić do notatek."
+  },
+  {
+    "id": 11,
+    "tytul": "Mistrz i Małgorzata",
+    "autor": "Michaił Bułhakow",
+    "status": "W trakcie",
+    "ocena": 9,
+    "data": "2026-11-29",
+    "okladka": "",
+    "notatki": "Świetny kontrast wątków."
+  },
+  {
+    "id": 12,
+    "tytul": "Paragraf 22",
+    "autor": "Joseph Heller",
+    "status": "Do przeczytania",
+    "ocena": 0,
+    "data": "2026-12-03",
+    "okladka": "",
+    "notatki": "Na zimową listę lektur."
+  }
+]
